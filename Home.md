@@ -1,1 +1,1 @@
-https://github.com/justmarshall/Quote_Generator
+https://justmarshall.github.io/Quote_Generator/
