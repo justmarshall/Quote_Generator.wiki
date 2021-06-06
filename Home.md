@@ -1,1 +1,1 @@
-Welcome to the Quote_Generator wiki!
+https://github.com/justmarshall/Quote_Generator
